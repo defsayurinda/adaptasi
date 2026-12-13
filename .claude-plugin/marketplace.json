@@ -1,6 +1,9 @@
 {
   "name": "adaptasi",
-  "owner": { "name": "Defsa Yurinda" },
+  "description": "Adaptasi: AI yang belajar dari koreksimu dan makin bagus tiap kali dipakai.",
+  "owner": {
+    "name": "Defsa Yurinda"
+  },
   "plugins": [
     {
       "name": "adaptasi",

@@ -5,7 +5,7 @@ Plugin/skill untuk Claude Code (dan ekspor ke claude.ai, ChatGPT, Gemini, Cursor
 dan aturanmu, menyaringnya menjadi pelajaran berskor, memasang pelajaran terbaik di setiap sesi baru, membuang
 yang gagal, dan menaikkan yang terus terbukti menjadi aturan tetap.
 
-[English summary below](#english) · Lisensi MIT · Hanya pustaka standar Python 3.9+ · Tanpa server, tanpa API key
+[English summary below](#english) · Lisensi MIT · Hanya pustaka standar Python 3.10+ · Tanpa server, tanpa API key
 
 ```
  kerja ──► TANGKAP (hook Stop) ──► kotak masuk ──► SARING (/adaptasi) ──► buku pelajaran

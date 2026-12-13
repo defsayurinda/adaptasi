@@ -1,0 +1,11 @@
+{
+  "name": "adaptasi",
+  "owner": { "name": "Defsa Yurinda" },
+  "plugins": [
+    {
+      "name": "adaptasi",
+      "source": "./plugins/adaptasi",
+      "description": "Mesin adaptasi: AI belajar dari koreksi dan pujianmu, makin bagus tiap kali dipakai."
+    }
+  ]
+}

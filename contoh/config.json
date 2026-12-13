@@ -1,0 +1,21 @@
+{
+  "language": "id",
+  "domains": {
+    "teknik": ["Studi Kasus", "Tugas Besar"],
+    "akademik": ["Skripsi", "Lomba"],
+    "konten": ["Channel"],
+    "kode": ["situs", "app"]
+  },
+  "promote_targets": {
+    "teknik": "<folder proyek>/CLAUDE.md",
+    "konten": "<folder channel>/panduan/EVOLUSI KONTEN.md",
+    "umum": "~/.claude/CLAUDE.md"
+  },
+  "inject_max_lessons": 12,
+  "inject_max_chars": 2500,
+  "reflect_after_signals": 10,
+  "reflect_after_days": 7,
+  "sleep_after_days": 60,
+  "retire_at_score": -2,
+  "promote_at_score": 3
+}

@@ -1,0 +1,8 @@
+{
+  "name": "adaptasi",
+  "version": "0.1.0",
+  "description": "Self-improving loop for AI agents: catches your corrections and praise, distills them into scored lessons, injects the best ones into every new session, retires what fails, and promotes what keeps working into permanent rules. Works for study, work and content.",
+  "author": { "name": "Defsa Yurinda" },
+  "license": "MIT",
+  "keywords": ["self-improving", "memory", "lessons", "feedback-loop", "claude-code", "skills", "hooks", "adaptation", "indonesia"]
+}

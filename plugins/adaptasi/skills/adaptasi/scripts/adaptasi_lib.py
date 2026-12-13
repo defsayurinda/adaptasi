@@ -1,6 +1,6 @@
 """Shared helpers for Adaptasi: data folder, config, lesson ledger, signal detection, scrubbing.
 
-Standard library only (Python 3.9+), so the hooks run anywhere Claude Code runs.
+Standard library only (Python 3.10+), so the hooks run anywhere Claude Code runs.
 The data folder holds everything personal; the engine (this repo) holds nothing personal.
 """
 from __future__ import annotations
